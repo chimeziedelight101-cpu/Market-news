@@ -160,3 +160,7 @@ CRYPTO|https://cointelegraph.com/magazine/how-to-survive-a-merry-little-crypto-i
 CRYPTO|https://cointelegraph.com/news/paris-tokenized-stock-hub-2030-working-group?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
 CRYPTO|https://news.bitcoin.com/finance/xrp-etf-xrpi-1-for-10-reverse-split-december-29/
 CRYPTO|https://news.bitcoin.com/featured/strategy-ceo-phong-le-pissed-off-bitcoin-3-5-billion-gain/
+CRUDE|https://oilprice.com/Energy/Energy-General/European-Gas-Prices-Jump-as-Two-LNG-Tankers-Are-Hit-Near-Hormuz.html
+CRYPTO|https://www.coindesk.com/markets/2026/12/23/bitcoin-traders-cling-to-hedges-down-to-usd35-000-as-usd10-6-billion-expiry-nears
+CRYPTO|https://cointelegraph.com/news/paribu-13-6-million-hot-wallet-theft-withdrawals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+CRYPTO|https://news.bitcoin.com/interview/tokenized-stocks-without-knowing-its-crypto-gabe-otte-ceo-of-dinari/
