@@ -132,3 +132,6 @@ CRYPTO|https://news.bitcoin.com/crypto-news/eclipse-mainnet-to-shut-down-as-ethe
 CRYPTO|https://news.bitcoin.com/market-updates/anthropics-claude-ignites-bitcoin-and-zcash-rally-with-quantum-research/
 CRYPTO|https://news.bitcoin.com/featured/polymarket-traders-see-84-odds-quantum-safe-bitcoin-upgrade-2028/
 CRYPTO|https://news.bitcoin.com/crypto-news/bitmine-coinbase-banking-giant-bny-form-ethereum-post-quantum-alliance/
+CRUDE|https://oilprice.com/Latest-Energy-News/World-News/Woodside-Ships-First-LNG-From-125-Billion-Scarborough-Project.html
+CRYPTO|https://www.coindesk.com/tech/2026/12/23/anthropic-s-claude-flags-gaps-in-bitcoin-s-plan-to-guard-against-quantum-computers
+CRYPTO|https://www.coindesk.com/tech/2026/12/23/ethereum-s-plan-to-survive-quantum-computers-favors-its-biggest-eth-stakers
