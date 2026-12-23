@@ -204,3 +204,4 @@ USDJPY|https://investinglive.com/central-banks/atlanta-fed-gdpnow-estimate-for-q
 CRYPTO|https://news.bitcoin.com/security/evernode-exploit-drains-over-2000-accounts-evr-token-plunges/
 CRUDE|https://oilprice.com/Energy/Natural-Gas/LNG-Glut-Pushed-Back-as-Qatars-Export-Disruptions-Drag-Into-2027.html
 CRUDE|https://investinglive.com/news/openai-s-90-billion-computing-bill-may-force-its-ipo-will-the-market-have-another-case-of-indigestion/
+CRYPTO|https://news.bitcoin.com/security/xrp-ledger-speeds-up-quantum-plans-us-lawmakers-urge-action/
