@@ -199,3 +199,6 @@ CRUDE|https://oilprice.com/Energy/Energy-General/US-Oil-Rig-Count-Continues-to-C
 CRUDE|https://investinglive.com/news/us-treasury-sells-24-billion-of-5-year-tips-at-a-high-yield-of-2-712/
 USDJPY|https://investinglive.com/central-banks/bank-of-canada-deliberations-less-economic-slack-and-inflation-risks-prompted-rate-hike-to-2-75/
 CRYPTO|https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+CRUDE|https://oilprice.com/Energy/Energy-General/China-Eyes-Rare-Earth-Export-Ban-as-US-Chip-War-Escalates.html
+USDJPY|https://investinglive.com/central-banks/atlanta-fed-gdpnow-estimate-for-q4-growth-falls-sharply-to-0-8-from-1-5/
+CRYPTO|https://news.bitcoin.com/security/evernode-exploit-drains-over-2000-accounts-evr-token-plunges/
