@@ -153,3 +153,6 @@ USDJPY|https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218b.pdf
 USDJPY|https://www.boj.or.jp/en/research/research_data/reri/index.htm
 CRYPTO|https://cointelegraph.com/news/china-hardware-sales-crypto-mining-ban?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
 CRYPTO|https://news.bitcoin.com/crypto-news/zcash-whale-150-million-zec-price-surge/
+CRUDE|https://oilprice.com/Latest-Energy-News/World-News/Iran-Reports-Another-Oil-Tanker-Ablaze-Near-the-Strait-of-Hormuz.html
+USDJPY|https://www.investing.com/news/forex-news/sterling-today-pound-slips-as-dollar-firms-before-us-inflation-data-5102060
+CRYPTO|https://cointelegraph.com/markets/bitcoin-pares-rallying-49k-anthropic-quantum-review?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
