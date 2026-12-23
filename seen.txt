@@ -176,3 +176,7 @@ CRUDE|https://investinglive.com/news/us-initial-jobless-claims-190k-vs-190k-esti
 CRYPTO|https://www.coindesk.com/tech/2026/12/23/live-updates-bitcoin-trading-near-usd47-000-ahead-of-key-inflation-data
 CRYPTO|https://www.coindesk.com/markets/2026/12/23/xrp-falls-19-in-a-month-as-sellers-keep-the-upper-hand-on-binance
 CRYPTO|https://news.bitcoin.com/featured/crypto-speculation-is-not-dead-industry-executives-challenge-coinbase-ceo-brian-armstrongs-claims/
+CRUDE|https://oilprice.com/Geopolitics/Europe/Suspected-Russian-Drone-Attack-Puts-Serbias-Ties-With-Moscow-at-Risk.html
+CRUDE|https://investinglive.com/news/us-november-new-home-sales-562k-vs-650k-expected/
+CRYPTO|https://investinglive.com/cryptocurrency/bitcoin-retraces-yesterday-s-gains-can-buyers-hold-the-break-points/
+CRYPTO|https://news.bitcoin.com/security/turkish-crypto-exchange-paribu-13-6-million-hot-wallet-breach/
