@@ -182,3 +182,7 @@ CRYPTO|https://investinglive.com/cryptocurrency/bitcoin-retraces-yesterday-s-gai
 CRYPTO|https://news.bitcoin.com/security/turkish-crypto-exchange-paribu-13-6-million-hot-wallet-breach/
 CRUDE|https://oilprice.com/Latest-Energy-News/World-News/China-Weighs-Rare-Earth-Export-Ban-to-Counter-US-Chip-Bill.html
 USDJPY|https://www.investing.com/news/forex-news/how-citi-sees-the-us-dollar-trading-next-5102550
+CRUDE|https://oilprice.com/Latest-Energy-News/World-News/PJM-Watchdog-Wants-Data-Center-Hookups-Stopped-Immediately.html
+CRUDE|https://oilprice.com/Energy/Natural-Gas/Shell-Joins-BP-in-the-Push-to-Develop-Venezuelas-Offshore-Gas-Wealth.html
+USDJPY|https://www.investing.com/news/forex-news/latin-american-currencies-mixed-as-inflation-pressures-persist-93CH-5102601
+CRYPTO|https://news.bitcoin.com/featured/bitcoin-quantum-search-interest-climbs-nearly-6x-x-activity-explodes-58-fold/
