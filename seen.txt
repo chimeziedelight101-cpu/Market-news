@@ -186,3 +186,6 @@ CRUDE|https://oilprice.com/Latest-Energy-News/World-News/PJM-Watchdog-Wants-Data
 CRUDE|https://oilprice.com/Energy/Natural-Gas/Shell-Joins-BP-in-the-Push-to-Develop-Venezuelas-Offshore-Gas-Wealth.html
 USDJPY|https://www.investing.com/news/forex-news/latin-american-currencies-mixed-as-inflation-pressures-persist-93CH-5102601
 CRYPTO|https://news.bitcoin.com/featured/bitcoin-quantum-search-interest-climbs-nearly-6x-x-activity-explodes-58-fold/
+CRUDE|https://oilprice.com/Energy/Crude-Oil/EIA-Shows-US-Petroleum-Inventories-Resume-Their-Climb.html
+CRYPTO|https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+CRYPTO|https://news.bitcoin.com/market-updates/bitcoin-quantum-relief-rally-fades-us-inflation-hits-3-4-percent/
