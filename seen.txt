@@ -159,3 +159,4 @@ CRYPTO|https://cointelegraph.com/markets/bitcoin-pares-rallying-49k-anthropic-qu
 CRYPTO|https://cointelegraph.com/magazine/how-to-survive-a-merry-little-crypto-interrogation-this-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
 CRYPTO|https://cointelegraph.com/news/paris-tokenized-stock-hub-2030-working-group?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
 CRYPTO|https://news.bitcoin.com/finance/xrp-etf-xrpi-1-for-10-reverse-split-december-29/
+CRYPTO|https://news.bitcoin.com/featured/strategy-ceo-phong-le-pissed-off-bitcoin-3-5-billion-gain/
