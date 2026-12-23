@@ -32,7 +32,6 @@ KEYWORDS = {
     "CRUDE": [
         "crude", "oil", "opec", "brent", "wti", "inventory", "inventories",
         "petroleum", "refinery", "sanction", "strait of hormuz", "supply", "output",
-        # Geopolitical / War Catalysts
         "iran", "iraq", "hormuz", "tanker", "blockade", "houthi",
         "missile", "strike", "war", "basra", "israel", "middle east",
     ],
@@ -53,35 +52,56 @@ BADGES = {
 }
 
 SEEN_FILE = "seen.txt"
+HEADERS = {"User-Agent": "Mozilla/5.0 (MarketNewsBot/1.0)"}
 
-seen_links = set()
+seen_list = []
 if os.path.exists(SEEN_FILE):
-    with open(SEEN_FILE, "r") as f:
-        seen_links = set(line.strip() for line in f if line.strip())
+    with open(SEEN_FILE, "r", encoding="utf-8") as f:
+        seen_list = [line.strip() for line in f if line.strip()]
+seen_links = set(seen_list)
 
-def send_telegram(text):
+def send_telegram(text: str):
     url = f"https://api.telegram.org/bot{BOT_TOKEN}/sendMessage"
-    requests.post(url, data={"chat_id": CHAT_ID, "text": text})
+    resp = requests.post(url, data={"chat_id": CHAT_ID, "text": text}, timeout=15)
+    print("TG:", resp.status_code, resp.text[:200])
 
-new_links = []
+matched = 0
+checked = 0
+
 for desk, feeds in DESK_FEEDS.items():
     kws = KEYWORDS[desk]
     badge = BADGES[desk]
     for feed_url in feeds:
-        feed = feedparser.parse(feed_url)
-        for entry in feed.entries[:10]:
-            link = entry.get("link", "").strip()
-            title = entry.get("title", "").strip()
-            key = f"{desk}|{link}"
-            if link and key not in seen_links:
-                seen_links.add(key)
-                new_links.append(key)
-                text_check = f"{title} {entry.get('summary', '')}".lower()
-                if any(kw in text_check for kw in kws):
-                    send_telegram(f"{badge} {title}\n{link}")
+        try:
+            r = requests.get(feed_url, headers=HEADERS, timeout=15)
+            feed = feedparser.parse(r.content)
+            entries = feed.entries[:10]
+            print(f"[{desk}] {feed_url} -> HTTP {r.status_code}, entries={len(entries)}")
+        except Exception as exc:
+            print(f"[{desk}] {feed_url} -> ERROR {exc}")
+            continue
 
-if new_links:
-    all_links = list(seen_links)[-800:]
-    with open(SEEN_FILE, "w") as f:
-        f.write("\n".join(all_links) + "\n")
+        for entry in entries:
+            link = (entry.get("link") or "").strip()
+            title = (entry.get("title") or "").strip()
+            if not link:
+                continue
+            checked += 1
+            key = f"{desk}|{link}"
+            if key in seen_links:
+                continue
+            seen_links.add(key)
+            seen_list.append(key)
+
+            text_check = f"{title} {entry.get('summary', '')}".lower()
+            if any(kw in text_check for kw in kws):
+                matched += 1
+                send_telegram(f"{badge} {title}\n{link}")
+
+print(f"Summary: checked={checked}, matched={matched}, total_seen={len(seen_list)}")
+
+if seen_list:
+    trimmed = seen_list[-800:]
+    with open(SEEN_FILE, "w", encoding="utf-8") as f:
+        f.write("\n".join(trimmed) + "\n")
         
