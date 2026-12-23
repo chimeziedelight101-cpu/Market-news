@@ -7,14 +7,20 @@ CHAT_ID = os.environ["CHAT_ID"]
 
 DESK_FEEDS = {
     "CRUDE": [
+        "https://oilprice.com/rss/main",
+        "https://investinglive.com/feed/news",
         "https://www.eia.gov/rss/todayinenergy.xml",
         "https://www.eia.gov/petroleum/weekly/includes/week_in_petroleum_rss.xml",
     ],
     "USDJPY": [
+        "https://investinglive.com/feed/centralbank",
+        "https://investinglive.com/feed/forexorders",
+        "https://www.investing.com/rss/news_1.rss",
         "https://www.boj.or.jp/en/rss/whatsnew.xml",
         "https://www.federalreserve.gov/feeds/press_all.xml",
     ],
     "CRYPTO": [
+        "https://investinglive.com/feed/cryptocurrency",
         "https://feeds.feedburner.com/CoinDesk",
         "https://cointelegraph.com/rss",
         "https://www.sec.gov/news/pressreleases.rss",
