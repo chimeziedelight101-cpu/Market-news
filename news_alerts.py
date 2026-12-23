@@ -75,4 +75,11 @@ if new_links:
     all_links = list(seen_links)[-800:]
     with open(SEEN_FILE, "w") as f:
         f.write("\n".join(all_links) + "\n")
+            "CRUDE": [
+        "crude", "oil", "opec", "brent", "wti", "inventory", "inventories",
+        "petroleum", "refinery", "sanction", "strait of hormuz", "supply", "output",
+        # Geopolitical / War Catalysts
+        "iran", "iraq", "hormuz", "tanker", "blockade", "houthi",
+        "missile", "strike", "war", "basra", "israel", "middle east",
+    ],
         
