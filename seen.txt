@@ -180,3 +180,5 @@ CRUDE|https://oilprice.com/Geopolitics/Europe/Suspected-Russian-Drone-Attack-Put
 CRUDE|https://investinglive.com/news/us-november-new-home-sales-562k-vs-650k-expected/
 CRYPTO|https://investinglive.com/cryptocurrency/bitcoin-retraces-yesterday-s-gains-can-buyers-hold-the-break-points/
 CRYPTO|https://news.bitcoin.com/security/turkish-crypto-exchange-paribu-13-6-million-hot-wallet-breach/
+CRUDE|https://oilprice.com/Latest-Energy-News/World-News/China-Weighs-Rare-Earth-Export-Ban-to-Counter-US-Chip-Bill.html
+USDJPY|https://www.investing.com/news/forex-news/how-citi-sees-the-us-dollar-trading-next-5102550
