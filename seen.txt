@@ -139,3 +139,17 @@ CRUDE|https://investinglive.com/news/spain-q3-final-gdp-0-7-vs-0-6-q-q-prelim/
 CRUDE|https://investinglive.com/news/german-import-prices-ease-in-november-but-underlying-price-pressures-remain-sticky/
 CRUDE|https://oilprice.com/Latest-Energy-News/World-News/IEA-Chief-Warns-Iran-War-Will-Reshape-Global-Energy-for-25-Years.html
 CRYPTO|https://news.bitcoin.com/market-updates/bitcoin-price-hits-49-6k-then-fades-as-50k-odds-slip-below-50/
+CRUDE|https://investinglive.com/news/china-weighs-rare-earth-export-curbs-as-us-china-chip-war-threatens-to-escalate/
+CRUDE|https://investinglive.com/news/spain-q3-gdp-revised-higher-as-economy-continues-to-outpace-the-euro-area/
+USDJPY|https://www.boj.or.jp/en/mopo/mpmsche_minu/minu_2026/g261030.pdf
+USDJPY|https://www.boj.or.jp/en/statistics/bis/ibs/index.htm
+USDJPY|https://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261218.xlsx
+USDJPY|https://www.boj.or.jp/en/research/research_data/cpi/index.htm
+USDJPY|https://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261220.htm
+USDJPY|https://www.boj.or.jp/en/research/imes/dps/dpse261221b.htm
+USDJPY|https://www.boj.or.jp/en/research/imes/dps/dpse261221a.htm
+USDJPY|https://www.boj.or.jp/en/statistics/bis/repo/index.htm
+USDJPY|https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218b.pdf
+USDJPY|https://www.boj.or.jp/en/research/research_data/reri/index.htm
+CRYPTO|https://cointelegraph.com/news/china-hardware-sales-crypto-mining-ban?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+CRYPTO|https://news.bitcoin.com/crypto-news/zcash-whale-150-million-zec-price-surge/
