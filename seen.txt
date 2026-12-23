@@ -205,3 +205,5 @@ CRYPTO|https://news.bitcoin.com/security/evernode-exploit-drains-over-2000-accou
 CRUDE|https://oilprice.com/Energy/Natural-Gas/LNG-Glut-Pushed-Back-as-Qatars-Export-Disruptions-Drag-Into-2027.html
 CRUDE|https://investinglive.com/news/openai-s-90-billion-computing-bill-may-force-its-ipo-will-the-market-have-another-case-of-indigestion/
 CRYPTO|https://news.bitcoin.com/security/xrp-ledger-speeds-up-quantum-plans-us-lawmakers-urge-action/
+CRUDE|https://investinglive.com/news/investinglive-americas-fx-news-wrap-23-dec-it-s-a-wrap-pce-inflation-remains-elevated-but-ai-stocks-rebound-ahead-of-christmas/
+USDJPY|https://investinglive.com/central-banks/economic-and-event-calendar-in-asia-thursday-december-24-2026-boj-gov-ueda-speaks/
