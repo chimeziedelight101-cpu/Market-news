@@ -1,9 +1,10 @@
 import os
+import time
 import feedparser
 import requests
 
-BOT_TOKEN = os.environ["BOT_TOKEN"]
-CHAT_ID = os.environ["CHAT_ID"]
+BOT_TOKEN = os.environ["BOT_TOKEN"].strip()
+CHAT_ID = os.environ["CHAT_ID"].strip()
 
 DESK_FEEDS = {
     "CRUDE": [
@@ -32,6 +33,7 @@ KEYWORDS = {
     "CRUDE": [
         "crude", "oil", "opec", "brent", "wti", "inventory", "inventories",
         "petroleum", "refinery", "sanction", "strait of hormuz", "supply", "output",
+        # Geopolitical / War Catalysts
         "iran", "iraq", "hormuz", "tanker", "blockade", "houthi",
         "missile", "strike", "war", "basra", "israel", "middle east",
     ],
@@ -60,48 +62,67 @@ if os.path.exists(SEEN_FILE):
         seen_list = [line.strip() for line in f if line.strip()]
 seen_links = set(seen_list)
 
-def send_telegram(text: str):
+def send_telegram(text: str, retries: int = 3) -> bool:
     url = f"https://api.telegram.org/bot{BOT_TOKEN}/sendMessage"
-    resp = requests.post(url, data={"chat_id": CHAT_ID, "text": text}, timeout=15)
-    print("TG:", resp.status_code, resp.text[:200])
+    for attempt in range(1, retries + 1):
+        try:
+            resp = requests.post(
+                url,
+                data={"chat_id": CHAT_ID, "text": text},
+                timeout=15,
+            )
+            print("TG:", resp.status_code, resp.text[:200])
+            if resp.status_code == 200:
+                return True
+        except requests.RequestException as exc:
+            print(f"TG retry {attempt}/{retries} failed: {exc}")
+        time.sleep(2 * attempt)
+    return False
 
 matched = 0
+sent = 0
 checked = 0
 
-for desk, feeds in DESK_FEEDS.items():
-    kws = KEYWORDS[desk]
-    badge = BADGES[desk]
-    for feed_url in feeds:
-        try:
-            r = requests.get(feed_url, headers=HEADERS, timeout=15)
-            feed = feedparser.parse(r.content)
-            entries = feed.entries[:10]
-            print(f"[{desk}] {feed_url} -> HTTP {r.status_code}, entries={len(entries)}")
-        except Exception as exc:
-            print(f"[{desk}] {feed_url} -> ERROR {exc}")
-            continue
-
-        for entry in entries:
-            link = (entry.get("link") or "").strip()
-            title = (entry.get("title") or "").strip()
-            if not link:
+try:
+    for desk, feeds in DESK_FEEDS.items():
+        kws = KEYWORDS[desk]
+        badge = BADGES[desk]
+        for feed_url in feeds:
+            try:
+                r = requests.get(feed_url, headers=HEADERS, timeout=15)
+                feed = feedparser.parse(r.content)
+                entries = feed.entries[:10]
+                print(f"[{desk}] {feed_url} -> HTTP {r.status_code}, entries={len(entries)}")
+            except Exception as exc:
+                print(f"[{desk}] {feed_url} -> ERROR {exc}")
                 continue
-            checked += 1
-            key = f"{desk}|{link}"
-            if key in seen_links:
-                continue
-            seen_links.add(key)
-            seen_list.append(key)
 
-            text_check = f"{title} {entry.get('summary', '')}".lower()
-            if any(kw in text_check for kw in kws):
-                matched += 1
-                send_telegram(f"{badge} {title}\n{link}")
+            for entry in entries:
+                link = (entry.get("link") or "").strip()
+                title = (entry.get("title") or "").strip()
+                if not link:
+                    continue
+                checked += 1
+                key = f"{desk}|{link}"
+                if key in seen_links:
+                    continue
 
-print(f"Summary: checked={checked}, matched={matched}, total_seen={len(seen_list)}")
-
-if seen_list:
-    trimmed = seen_list[-800:]
-    with open(SEEN_FILE, "w", encoding="utf-8") as f:
-        f.write("\n".join(trimmed) + "\n")
-        
+                text_check = f"{title} {entry.get('summary', '')}".lower()
+                if any(kw in text_check for kw in kws):
+                    matched += 1
+                    ok = send_telegram(f"{badge} {title}\n{link}")
+                    if ok:
+                        sent += 1
+                        seen_links.add(key)
+                        seen_list.append(key)
+                        time.sleep(0.5)
+                else:
+                    seen_links.add(key)
+                    seen_list.append(key)
+finally:
+    print(f"Summary: checked={checked}, matched={matched}, sent={sent}, total_seen={len(seen_list)}")
+    if seen_list:
+        trimmed = seen_list[-800:]
+        with open(SEEN_FILE, "w", encoding="utf-8") as f:
+            f.write("\n".join(trimmed) + "\n")
+            
