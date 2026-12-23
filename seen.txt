@@ -137,3 +137,5 @@ CRYPTO|https://www.coindesk.com/tech/2026/12/23/anthropic-s-claude-flags-gaps-in
 CRYPTO|https://www.coindesk.com/tech/2026/12/23/ethereum-s-plan-to-survive-quantum-computers-favors-its-biggest-eth-stakers
 CRUDE|https://investinglive.com/news/spain-q3-final-gdp-0-7-vs-0-6-q-q-prelim/
 CRUDE|https://investinglive.com/news/german-import-prices-ease-in-november-but-underlying-price-pressures-remain-sticky/
+CRUDE|https://oilprice.com/Latest-Energy-News/World-News/IEA-Chief-Warns-Iran-War-Will-Reshape-Global-Energy-for-25-Years.html
+CRYPTO|https://news.bitcoin.com/market-updates/bitcoin-price-hits-49-6k-then-fades-as-50k-odds-slip-below-50/
