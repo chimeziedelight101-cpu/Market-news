@@ -259,3 +259,5 @@ CRUDE|https://oilprice.com/Energy/Oil-Prices/Oil-Gives-Back-War-Premium-After-Ta
 CRYPTO|https://news.bitcoin.com/featured/blockchain-of-the-year-2026-hyperliquid-zcash-rare-bright-spots/
 CRUDE|https://oilprice.com/Geopolitics/Middle-East/Syrias-Energy-Comeback-Threatens-Russias-Middle-Eastern-Ambitions.html
 CRUDE|https://investinglive.com/news/trump-1-0-vs-biden-vs-trump-2-0-how-do-gdp-growth-and-inflation-stack-up/
+USDJPY|https://www.investing.com/news/forex-news/loonie-steady-as-growth-worries-and-firm-us-dollar-restrain-gains-on-christmas-eve-5103966
+CRYPTO|https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
