@@ -219,3 +219,6 @@ CRYPTO|https://news.bitcoin.com/featured/uae-royal-pulls-out-of-trump-familys-cr
 USDJPY|https://investinglive.com/central-banks/pboc-is-expected-to-set-the-usd-cny-reference-rate-at-6-7036-reuters-estimate/
 CRYPTO|https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
 CRYPTO|https://news.bitcoin.com/crypto-news/bitmine-chairman-tom-lee-justifies-payment-package-as-funeral-music-play-in-the-background/
+USDJPY|https://investinglive.com/central-banks/pboc-sets-usd-cny-reference-rate-for-today-at-6-7040-vs-estimate-at-6-7036/
+USDJPY|https://investinglive.com/central-banks/two-tokyo-cpi-numbers-to-watch-on-christmas-day-and-why-the-smaller-one-matters-more/
+CRYPTO|https://investinglive.com/cryptocurrency/fidelity-not-blackrock-is-the-outlier-in-bitcoin-s-latest-etf-outflows/
