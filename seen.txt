@@ -235,3 +235,8 @@ CRYPTO|https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-e
 CRYPTO|https://news.bitcoin.com/featured/wall-street-underestimates-bitcoins-quantum-options-strategist-says/
 USDJPY|https://www.investing.com/news/forex-news/asian-currencies-gain-as-dollar-retreats-after-us-inflation-data-won-yuan-lead-5103658
 CRYPTO|https://news.bitcoin.com/crypto-news/another-ethereum-l2-falls-as-boba-network-pivots-to-base/
+USDJPY|https://investinglive.com/orders/fx-option-expiries-for-24-december-10am-new-york-cut/
+CRYPTO|https://www.coindesk.com/markets/2026/12/24/experimental-crypto-projects-are-ditching-decimals-to-let-miners-train-ai
+CRYPTO|https://www.coindesk.com/tech/2026/12/24/a-proposed-bitcoin-quantum-fix-could-take-more-than-1-of-small-balances-in-fees
+CRYPTO|https://www.coindesk.com/markets/2026/12/24/sol-strategies-has-sold-35-of-its-solana-tokens-since-september-to-keep-its-lenders-paid
+CRYPTO|https://news.bitcoin.com/defi/uniswap-trades-690b-tops-all-crypto-exchanges-except-binance-2026/
