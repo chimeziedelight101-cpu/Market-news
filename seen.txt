@@ -242,3 +242,6 @@ CRYPTO|https://www.coindesk.com/markets/2026/12/24/sol-strategies-has-sold-35-of
 CRYPTO|https://news.bitcoin.com/defi/uniswap-trades-690b-tops-all-crypto-exchanges-except-binance-2026/
 USDJPY|http://www.boj.or.jp/en/paym/bond/mbond_list/mbond261224.pdf
 CRYPTO|https://news.bitcoin.com/featured/bitcoin-worst-trading-days-2026-quantum-panic-fed-fears-market-meltdowns/
+CRUDE|https://investinglive.com/news/heads-up-which-markets-are-closed-over-the-christmas-holidays/
+CRYPTO|https://www.coindesk.com/markets/2026/12/24/bitcoin-coils-in-a-tight-triangle-after-its-plunge-from-usd60-000-here-s-what-happens-next
+CRYPTO|https://news.bitcoin.com/opinion-and-analysis/the-24-hour-clock-what-to-do-when-your-crypto-gets-hacked/
