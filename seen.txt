@@ -257,3 +257,5 @@ USDJPY|https://www.investing.com/news/forex-news/us-yields-hover-above-5-after-h
 CRYPTO|https://www.coindesk.com/tech/2026/12/24/live-updates-bitcoin-makes-christmas-push-for-usd50-000
 CRUDE|https://oilprice.com/Energy/Oil-Prices/Oil-Gives-Back-War-Premium-After-Tanker-Attacks-Spark-Rally.html
 CRYPTO|https://news.bitcoin.com/featured/blockchain-of-the-year-2026-hyperliquid-zcash-rare-bright-spots/
+CRUDE|https://oilprice.com/Geopolitics/Middle-East/Syrias-Energy-Comeback-Threatens-Russias-Middle-Eastern-Ambitions.html
+CRUDE|https://investinglive.com/news/trump-1-0-vs-biden-vs-trump-2-0-how-do-gdp-growth-and-inflation-stack-up/
