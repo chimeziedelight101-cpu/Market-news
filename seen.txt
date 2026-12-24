@@ -212,3 +212,7 @@ CRUDE|https://investinglive.com/news/us-china-trade-truce-extended-to-july-10-bu
 USDJPY|https://investinglive.com/central-banks/fed-seen-hiking-in-january-but-big-banks-are-125bp-apart-on-where-rates-end-2027/
 CRYPTO|https://news.bitcoin.com/mining/china-moves-expand-bitcoin-mining-ban-hardware-manufacturers/
 USDJPY|http://www.boj.or.jp/en/statistics/pi/cspi_release/sppi2611.pdf
+CRUDE|https://investinglive.com/news/japan-services-ppi-misses-at-3-7-but-blame-shipping-labour-heavy-prices-ticked-up/
+USDJPY|https://investinglive.com/central-banks/has-us-core-inflation-peaked-november-s-0-2-rise-was-a-rounding-error-away-from-0-3/
+CRYPTO|https://cointelegraph.com/magazine/5-unsettling-ai-privacy-never-be-the-same?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+CRYPTO|https://news.bitcoin.com/featured/uae-royal-pulls-out-of-trump-familys-crypto-venture-report/
