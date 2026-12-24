@@ -269,3 +269,4 @@ CRYPTO|https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token
 CRYPTO|https://news.bitcoin.com/featured/person-of-the-year-2026-industry-leaders-advanced-crypto-amid-turmoil/
 CRUDE|https://oilprice.com/Alternative-Energy/Nuclear-Power/Japans-Nuclear-Comeback-Is-Running-Out-of-Time.html
 CRYPTO|https://news.bitcoin.com/finance/trump-blasts-fed-as-biggest-problem-not-china-over-hikes/
+USDJPY|https://investinglive.com/central-banks/japan-is-open-on-25-december-2026-tokyo-cpi-data-is-due/
