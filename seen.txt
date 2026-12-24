@@ -240,3 +240,5 @@ CRYPTO|https://www.coindesk.com/markets/2026/12/24/experimental-crypto-projects-
 CRYPTO|https://www.coindesk.com/tech/2026/12/24/a-proposed-bitcoin-quantum-fix-could-take-more-than-1-of-small-balances-in-fees
 CRYPTO|https://www.coindesk.com/markets/2026/12/24/sol-strategies-has-sold-35-of-its-solana-tokens-since-september-to-keep-its-lenders-paid
 CRYPTO|https://news.bitcoin.com/defi/uniswap-trades-690b-tops-all-crypto-exchanges-except-binance-2026/
+USDJPY|http://www.boj.or.jp/en/paym/bond/mbond_list/mbond261224.pdf
+CRYPTO|https://news.bitcoin.com/featured/bitcoin-worst-trading-days-2026-quantum-panic-fed-fears-market-meltdowns/
