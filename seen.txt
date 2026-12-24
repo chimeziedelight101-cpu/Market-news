@@ -233,3 +233,5 @@ USDJPY|https://investinglive.com/central-banks/boj-gov-ueda-says-ai-is-now-a-key
 USDJPY|http://www.boj.or.jp/en/about/press/koen_2026/ko261224a.htm
 CRYPTO|https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
 CRYPTO|https://news.bitcoin.com/featured/wall-street-underestimates-bitcoins-quantum-options-strategist-says/
+USDJPY|https://www.investing.com/news/forex-news/asian-currencies-gain-as-dollar-retreats-after-us-inflation-data-won-yuan-lead-5103658
+CRYPTO|https://news.bitcoin.com/crypto-news/another-ethereum-l2-falls-as-boba-network-pivots-to-base/
