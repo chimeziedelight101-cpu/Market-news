@@ -249,3 +249,5 @@ CRYPTO|https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us
 USDJPY|https://investinglive.com/central-banks/ecb-policymaker-stournaras-signals-a-pause-in-february-markets-eye-a-mid-year-rate-hike/
 CRYPTO|https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
 CRYPTO|https://news.bitcoin.com/featured/year-bitcoin-2026-from-97k-high-40k-quantum-crash/
+CRYPTO|https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+CRYPTO|https://news.bitcoin.com/regulation-and-legal/openai-ceo-urges-us-to-create-federal-agency-to-regulate-ai/
