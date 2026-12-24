@@ -216,3 +216,6 @@ CRUDE|https://investinglive.com/news/japan-services-ppi-misses-at-3-7-but-blame-
 USDJPY|https://investinglive.com/central-banks/has-us-core-inflation-peaked-november-s-0-2-rise-was-a-rounding-error-away-from-0-3/
 CRYPTO|https://cointelegraph.com/magazine/5-unsettling-ai-privacy-never-be-the-same?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
 CRYPTO|https://news.bitcoin.com/featured/uae-royal-pulls-out-of-trump-familys-crypto-venture-report/
+USDJPY|https://investinglive.com/central-banks/pboc-is-expected-to-set-the-usd-cny-reference-rate-at-6-7036-reuters-estimate/
+CRYPTO|https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+CRYPTO|https://news.bitcoin.com/crypto-news/bitmine-chairman-tom-lee-justifies-payment-package-as-funeral-music-play-in-the-background/
