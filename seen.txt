@@ -291,3 +291,5 @@ CRYPTO|https://www.coindesk.com/tech/2026/12/24/ripple-brings-forward-xrp-s-quan
 CRYPTO|https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
 CRYPTO|https://news.bitcoin.com/opinion-and-analysis/all-i-want-for-christmas-is-a-bitcoin-bottom-week-in-review/
 CRYPTO|https://news.bitcoin.com/finance/ray-dalio-predicts-debt-crisis-urges-ditching-market-timing/
+CRYPTO|https://www.coindesk.com/tokenization/2026/12/25/the-sec-is-breaking-down-the-barriers-between-wall-street-and-crypto
+CRYPTO|https://www.coindesk.com/markets/2026/12/25/sanctioned-russian-banking-giant-sberbank-rolls-out-bitcoin-trading-to-all-clients
