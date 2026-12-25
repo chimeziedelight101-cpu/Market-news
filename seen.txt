@@ -276,3 +276,5 @@ CRYPTO|https://investinglive.com/cryptocurrency/bitcoin-trades-on-christmas-day-
 CRYPTO|https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
 CRYPTO|https://news.bitcoin.com/featured/70-725-dormant-bitcoin-worth-3-3b-move-in-12-months-as-december-steals-the-show/
 CRYPTO|https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce
+USDJPY|http://www.boj.or.jp/en/paym/bond/ryudo.pdf
+CRYPTO|https://www.coindesk.com/tech/2026/12/25/china-moves-to-ban-building-selling-and-even-storing-bitcoin-mining-machines
