@@ -281,3 +281,5 @@ CRYPTO|https://www.coindesk.com/tech/2026/12/25/china-moves-to-ban-building-sell
 USDJPY|https://www.investing.com/news/forex-news/chinese-yuan-weakens-as-us-chip-restrictions-spur-trade-war-fears-5104072
 USDJPY|http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/mpr261225a.pdf
 CRYPTO|https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+CRYPTO|https://www.coindesk.com/policy/2026/12/24/cardano-asks-ada-voters-to-update-its-constitution-ahead-of-a-major-upgrade
+CRYPTO|https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
