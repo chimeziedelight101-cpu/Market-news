@@ -278,3 +278,5 @@ CRYPTO|https://news.bitcoin.com/featured/70-725-dormant-bitcoin-worth-3-3b-move-
 CRYPTO|https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce
 USDJPY|http://www.boj.or.jp/en/paym/bond/ryudo.pdf
 CRYPTO|https://www.coindesk.com/tech/2026/12/25/china-moves-to-ban-building-selling-and-even-storing-bitcoin-mining-machines
+USDJPY|https://www.investing.com/news/forex-news/chinese-yuan-weakens-as-us-chip-restrictions-spur-trade-war-fears-5104072
+USDJPY|http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/mpr261225a.pdf
