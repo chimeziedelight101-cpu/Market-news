@@ -295,3 +295,4 @@ CRYPTO|https://www.coindesk.com/tokenization/2026/12/25/the-sec-is-breaking-down
 CRYPTO|https://www.coindesk.com/markets/2026/12/25/sanctioned-russian-banking-giant-sberbank-rolls-out-bitcoin-trading-to-all-clients
 CRYPTO|https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million
 CRYPTO|https://news.bitcoin.com/featured/app-of-the-year-2026-5-platforms-expanded-crypto-reach/
+CRYPTO|https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
