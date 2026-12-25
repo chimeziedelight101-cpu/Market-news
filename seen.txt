@@ -302,3 +302,4 @@ CRYPTO|https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-sta
 CRYPTO|https://www.coindesk.com/business/2026/12/25/inside-venice-bitcoin-pioneer-erik-voorhees-usd1-billion-private-ai-company
 CRYPTO|https://news.bitcoin.com/featured/news-story-of-the-year-2026-quantum-war-mode-record-6-3b-heist/
 CRUDE|https://oilprice.com/Energy/Energy-General/Can-Nigeria-Become-an-Oil-Powerhouse-and-a-Clean-Energy-Leader.html
+CRYPTO|https://news.bitcoin.com/security/coinbase-confirms-christmas-day-exploit-after-84-6m-drain/
