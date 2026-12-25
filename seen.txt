@@ -272,3 +272,6 @@ CRYPTO|https://news.bitcoin.com/finance/trump-blasts-fed-as-biggest-problem-not-
 USDJPY|https://investinglive.com/central-banks/japan-is-open-on-25-december-2026-tokyo-cpi-data-is-due/
 CRYPTO|https://news.bitcoin.com/featured/crypto-stocks-2026-year-typical-crypto-stock-lost-59-percent/
 USDJPY|https://investinglive.com/central-banks/tokyo-core-inflation-tops-3-in-december-but-falls-just-short-of-forecast/
+CRYPTO|https://investinglive.com/cryptocurrency/bitcoin-trades-on-christmas-day-while-us-markets-are-shut-and-9bn-of-options-expire/
+CRYPTO|https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+CRYPTO|https://news.bitcoin.com/featured/70-725-dormant-bitcoin-worth-3-3b-move-in-12-months-as-december-steals-the-show/
