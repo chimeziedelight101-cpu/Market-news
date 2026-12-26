@@ -316,3 +316,4 @@ CRYPTO|https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-roll
 CRYPTO|https://www.coindesk.com/tech/2026/12/23/ai-models-built-to-catch-bitcoin-criminals-look-far-better-on-paper-than-they-are
 CRYPTO|https://news.bitcoin.com/price-predictions/mcglone-warns-bitcoin-will-sink-below-10x-gold-in-2027/
 CRYPTO|https://news.bitcoin.com/featured/kol-of-the-year-2026-crypto-personalities-takes-shaped-chaotic-year/
+CRUDE|https://oilprice.com/Metals/Commodities/7-Commodities-That-Could-Choke-the-Clean-Energy-Boom.html
