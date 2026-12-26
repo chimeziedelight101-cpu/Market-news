@@ -311,3 +311,4 @@ CRYPTO|https://www.coindesk.com/tech/2026/12/26/japan-s-biggest-power-company-so
 CRYPTO|https://news.bitcoin.com/featured/ether-etfs-2026-1-74b-exodus-record-withdrawals-staking-pivot/
 CRYPTO|https://news.bitcoin.com/featured/strategy-hits-855k-btc-after-14-7b-buying-spree-yet-shares-carry-less-bitcoin/
 USDJPY|https://www.investing.com/news/forex-news/citis-2027-usdjpy-forecast-key-rate-drivers-and-currency-targets-5104134
+CRYPTO|https://news.bitcoin.com/bitcoin-etf/bitcoin-etfs-2026-record-outflows-first-losing-year/
