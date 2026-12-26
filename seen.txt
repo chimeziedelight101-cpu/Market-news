@@ -317,3 +317,4 @@ CRYPTO|https://www.coindesk.com/tech/2026/12/23/ai-models-built-to-catch-bitcoin
 CRYPTO|https://news.bitcoin.com/price-predictions/mcglone-warns-bitcoin-will-sink-below-10x-gold-in-2027/
 CRYPTO|https://news.bitcoin.com/featured/kol-of-the-year-2026-crypto-personalities-takes-shaped-chaotic-year/
 CRUDE|https://oilprice.com/Metals/Commodities/7-Commodities-That-Could-Choke-the-Clean-Energy-Boom.html
+CRYPTO|https://news.bitcoin.com/featured/104m-bitcoin-liberated-761-casascius-pieces-2026/
