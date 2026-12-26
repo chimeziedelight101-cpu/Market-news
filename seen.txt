@@ -322,3 +322,4 @@ CRYPTO|https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats
 CRYPTO|https://www.coindesk.com/markets/2026/12/26/bitcoin-s-santa-rally-reputation-is-mostly-a-myth-an-11-year-review-finds
 CRYPTO|https://news.bitcoin.com/finance/deal-of-the-year-2026-mastercard-1-8b-bvnk-acquisition-takes-crown/
 CRUDE|https://oilprice.com/Alternative-Energy/Nuclear-Power/The-Hidden-Cost-of-the-Worlds-Nuclear-Revival.html
+CRYPTO|https://news.bitcoin.com/security/wsj-uncovers-undisclosed-binance-breaches-before-6-3b-heist/
