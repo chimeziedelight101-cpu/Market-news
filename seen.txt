@@ -318,3 +318,4 @@ CRYPTO|https://news.bitcoin.com/price-predictions/mcglone-warns-bitcoin-will-sin
 CRYPTO|https://news.bitcoin.com/featured/kol-of-the-year-2026-crypto-personalities-takes-shaped-chaotic-year/
 CRUDE|https://oilprice.com/Metals/Commodities/7-Commodities-That-Could-Choke-the-Clean-Energy-Boom.html
 CRYPTO|https://news.bitcoin.com/featured/104m-bitcoin-liberated-761-casascius-pieces-2026/
+CRYPTO|https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
