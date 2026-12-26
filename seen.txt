@@ -308,3 +308,4 @@ CRUDE|https://oilprice.com/Alternative-Energy/Wind-Power/Worlds-Largest-Wind-Far
 CRYPTO|https://news.bitcoin.com/featured/how-wall-street-embraced-tokenized-stocks-2026-what-expect-2027/
 CRYPTO|https://news.bitcoin.com/finance/four-hawkish-fed-chiefs-lose-votes-in-2027-fomc-shakeup/
 CRYPTO|https://www.coindesk.com/tech/2026/12/26/japan-s-biggest-power-company-sold-its-bitcoin-miner-business-an-onsen-may-give-it-a-second-life
+CRYPTO|https://news.bitcoin.com/featured/ether-etfs-2026-1-74b-exodus-record-withdrawals-staking-pivot/
