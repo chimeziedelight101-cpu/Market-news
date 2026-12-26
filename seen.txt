@@ -309,3 +309,4 @@ CRYPTO|https://news.bitcoin.com/featured/how-wall-street-embraced-tokenized-stoc
 CRYPTO|https://news.bitcoin.com/finance/four-hawkish-fed-chiefs-lose-votes-in-2027-fomc-shakeup/
 CRYPTO|https://www.coindesk.com/tech/2026/12/26/japan-s-biggest-power-company-sold-its-bitcoin-miner-business-an-onsen-may-give-it-a-second-life
 CRYPTO|https://news.bitcoin.com/featured/ether-etfs-2026-1-74b-exodus-record-withdrawals-staking-pivot/
+CRYPTO|https://news.bitcoin.com/featured/strategy-hits-855k-btc-after-14-7b-buying-spree-yet-shares-carry-less-bitcoin/
