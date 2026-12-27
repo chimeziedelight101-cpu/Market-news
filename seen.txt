@@ -328,3 +328,4 @@ CRUDE|https://oilprice.com/Energy/Crude-Oil/Inside-The-US-Oil-Play-Unlocking-Ira
 CRYPTO|https://news.bitcoin.com/featured/xrp-stays-ripples-north-star-2026-16t-opportunity-quantum-sprint/
 CRYPTO|https://investinglive.com/cryptocurrency/bitcoin-price-prediction-for-2027-six-forecasts-compared/
 CRYPTO|https://news.bitcoin.com/mining/bitcoin-mining-2026-year-survival-innovation-transformation/
+CRYPTO|https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
