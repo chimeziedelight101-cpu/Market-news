@@ -339,3 +339,4 @@ CRYPTO|https://news.bitcoin.com/featured/zcash-2026-privacy-crisis-zec-price-res
 CRYPTO|https://www.coindesk.com/policy/2026/12/27/how-to-talk-to-journalists-state-of-crypto
 CRYPTO|https://news.bitcoin.com/crypto-news/coinbase-exec-cracks-bitcoin-whitepaper-pdfs-finds-no-name/
 USDJPY|https://investinglive.com/central-banks/boj-summary-of-opinions-preview-7-2-vote-puts-the-pace-of-2027-rate-hikes-in-focus/
+CRYPTO|https://news.bitcoin.com/finance/biggest-crypto-winners-losers-2026-only-7-billion-dollar-coins-made-money/
