@@ -337,3 +337,4 @@ CRYPTO|https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-aft
 CRYPTO|https://news.bitcoin.com/featured/bitcoins-rally-fades-as-us-inflation-hits-3-4-robinhood-sets-2027-quantum-defense-target-and-more-weekly-recap/
 CRYPTO|https://news.bitcoin.com/featured/zcash-2026-privacy-crisis-zec-price-resurgence-wall-streets-embrace/
 CRYPTO|https://www.coindesk.com/policy/2026/12/27/how-to-talk-to-journalists-state-of-crypto
+CRYPTO|https://news.bitcoin.com/crypto-news/coinbase-exec-cracks-bitcoin-whitepaper-pdfs-finds-no-name/
