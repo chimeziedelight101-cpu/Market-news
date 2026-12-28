@@ -345,3 +345,4 @@ USDJPY|https://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf
 USDJPY|https://investinglive.com/central-banks/boj-opinions-weak-yen-bolstered-case-for-december-hike-but-one-view-allows-for-rate-cuts/
 USDJPY|http://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf
 CRYPTO|https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+USDJPY|https://www.investing.com/news/forex-news/yen-briefly-hits-5month-low-after-boj-policy-signals-5104233
