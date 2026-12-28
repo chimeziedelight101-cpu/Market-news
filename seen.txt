@@ -385,3 +385,7 @@ CRYPTO|https://cointelegraph.com/news/vietnam-first-crypto-exchange-license-scex
 CRUDE|https://oilprice.com/Energy/Energy-General/The-10-Biggest-Energy-Stories-of-2026.html
 CRUDE|https://investinglive.com/news/trump-says-there-could-be-more-strikes-against-cuba/
 CRYPTO|https://news.bitcoin.com/crypto-news/surprise-of-the-year-5-bitcoin-crypto-biggest-shocks-2026/
+CRUDE|https://oilprice.com/Metals/Commodities/Rare-Earth-Stocks-Climb-as-Trump-Lets-China-Chip-Bill-Pass.html
+CRUDE|https://oilprice.com/Latest-Energy-News/World-News/US-Oil-Reserve-Sinks-to-2557-Million-Barrels-Lowest-Since-1982.html
+CRUDE|https://investinglive.com/news/dallas-fed-december-manufacturing-business-index-1-9-vs-6-8-prior/
+CRUDE|https://investinglive.com/news/trump-strikes-were-a-complete-success-on-cuba/
