@@ -389,3 +389,5 @@ CRUDE|https://oilprice.com/Metals/Commodities/Rare-Earth-Stocks-Climb-as-Trump-L
 CRUDE|https://oilprice.com/Latest-Energy-News/World-News/US-Oil-Reserve-Sinks-to-2557-Million-Barrels-Lowest-Since-1982.html
 CRUDE|https://investinglive.com/news/dallas-fed-december-manufacturing-business-index-1-9-vs-6-8-prior/
 CRUDE|https://investinglive.com/news/trump-strikes-were-a-complete-success-on-cuba/
+CRUDE|https://oilprice.com/Latest-Energy-News/World-News/Nigeria-and-Algeria-Advance-13-Billion-Trans-Saharan-Gas-Pipeline.html
+CRYPTO|https://cointelegraph.com/markets/bitcoin-holds-48k-us-strikes-cuba-weigh-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
