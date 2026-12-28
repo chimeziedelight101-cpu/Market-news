@@ -382,3 +382,6 @@ CRUDE|https://oilprice.com/Latest-Energy-News/World-News/Asia-Bargains-for-Bette
 CRUDE|https://investinglive.com/news/us-advanced-good-trade-balance-162-7b-vs-147-2b-estimate/
 CRYPTO|https://cointelegraph.com/news/strategy-skips-bitcoin-buy-243m-strc-repurchase?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
 CRYPTO|https://cointelegraph.com/news/vietnam-first-crypto-exchange-license-scex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+CRUDE|https://oilprice.com/Energy/Energy-General/The-10-Biggest-Energy-Stories-of-2026.html
+CRUDE|https://investinglive.com/news/trump-says-there-could-be-more-strikes-against-cuba/
+CRYPTO|https://news.bitcoin.com/crypto-news/surprise-of-the-year-5-bitcoin-crypto-biggest-shocks-2026/
