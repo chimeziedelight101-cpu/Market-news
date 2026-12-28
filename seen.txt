@@ -362,3 +362,4 @@ CRUDE|https://investinglive.com/news/the-potential-war-between-us-and-cuba-and-t
 CRYPTO|https://www.coindesk.com/markets/2026/12/28/u-s-attacks-cuba-bitcoin-and-gold-drop
 CRYPTO|https://www.coindesk.com/markets/2026/12/28/trump-names-america-s-most-dangerous-enemy-and-it-s-the-same-one-early-bitcoiners-fought
 CRYPTO|https://cointelegraph.com/news/china-ai-malware-mine-30-cryptocurrencies?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+CRYPTO|https://news.bitcoin.com/crypto-news/bitcoin-slides-below-48k-after-us-military-strikes-cuba/
