@@ -397,3 +397,7 @@ CRYPTO|https://news.bitcoin.com/featured/satoshi-suspect-and-bitcoins-first-publ
 CRUDE|https://oilprice.com/Energy/Natural-Gas/Trumps-LNG-Play-to-Pull-Iraq-Out-of-Irans-Orbit.html
 CRYPTO|https://investinglive.com/cryptocurrency/bitcoin-falls-below-the-100-hour-ma-but-buyers-hold-the-200-hour-ma/
 CRUDE|https://oilprice.com/Latest-Energy-News/World-News/India-Adds-Record-Renewable-Energy-Capacity-in-2026.html
+CRUDE|https://oilprice.com/Latest-Energy-News/World-News/US-Goods-Trade-Deficit-Hits-Record-as-Gulf-Coast-Crude-Exports-Slump.html
+CRUDE|https://oilprice.com/Energy/Energy-General/Where-Investors-Are-Turning-in-2027-as-Easy-AI-Profits-Dry-Up.html
+CRYPTO|https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+CRYPTO|https://news.bitcoin.com/featured/country-of-the-year-2026-regions-biggest-impact-crypto/
