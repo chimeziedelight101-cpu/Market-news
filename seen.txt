@@ -391,3 +391,6 @@ CRUDE|https://investinglive.com/news/dallas-fed-december-manufacturing-business-
 CRUDE|https://investinglive.com/news/trump-strikes-were-a-complete-success-on-cuba/
 CRUDE|https://oilprice.com/Latest-Energy-News/World-News/Nigeria-and-Algeria-Advance-13-Billion-Trans-Saharan-Gas-Pipeline.html
 CRYPTO|https://cointelegraph.com/markets/bitcoin-holds-48k-us-strikes-cuba-weigh-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+CRUDE|https://oilprice.com/Latest-Energy-News/World-News/Grid-Constraints-Threaten-UK-Truck-and-Bus-Electrification-Goals.html
+CRUDE|https://oilprice.com/Geopolitics/Asia/War-and-Sanctions-Are-Driving-Iran-Into-the-Arms-of-the-Taliban.html
+CRYPTO|https://news.bitcoin.com/featured/satoshi-suspect-and-bitcoins-first-public-critic-warned-against-nist-curves-13-years-ago/
