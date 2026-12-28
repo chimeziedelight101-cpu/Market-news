@@ -410,3 +410,4 @@ CRUDE|https://oilprice.com/Energy/Crude-Oil/Europes-Russian-LNG-Ban-Arrives-With
 CRUDE|https://investinglive.com/news/investinglive-americas-fx-news-wrap-28-dec-us-stocks-fall-as-chip-concerns-temper-santa-claus-rally/
 CRUDE|https://oilprice.com/Energy/Crude-Oil/Why-Iraq-Wont-Leave-OPEC-in-2027.html
 CRYPTO|https://news.bitcoin.com/security/google-deepmind-blocks-gemini-from-breaking-crypto-schemes/
+USDJPY|http://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2611.pdf
