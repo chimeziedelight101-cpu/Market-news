@@ -394,3 +394,5 @@ CRYPTO|https://cointelegraph.com/markets/bitcoin-holds-48k-us-strikes-cuba-weigh
 CRUDE|https://oilprice.com/Latest-Energy-News/World-News/Grid-Constraints-Threaten-UK-Truck-and-Bus-Electrification-Goals.html
 CRUDE|https://oilprice.com/Geopolitics/Asia/War-and-Sanctions-Are-Driving-Iran-Into-the-Arms-of-the-Taliban.html
 CRYPTO|https://news.bitcoin.com/featured/satoshi-suspect-and-bitcoins-first-public-critic-warned-against-nist-curves-13-years-ago/
+CRUDE|https://oilprice.com/Energy/Natural-Gas/Trumps-LNG-Play-to-Pull-Iraq-Out-of-Irans-Orbit.html
+CRYPTO|https://investinglive.com/cryptocurrency/bitcoin-falls-below-the-100-hour-ma-but-buyers-hold-the-200-hour-ma/
