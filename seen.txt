@@ -354,3 +354,5 @@ USDJPY|https://investinglive.com/orders/fx-option-expiries-for-28-december-10am-
 CRYPTO|https://www.coindesk.com/markets/2026/12/28/it-s-almost-2027-and-xrp-bulls-still-haven-t-solved-the-2017-problem
 CRYPTO|https://www.coindesk.com/markets/2026/12/28/bitcoin-mining-difficulty-heads-for-its-first-annual-decline-since-its-2009-launch
 CRYPTO|https://www.coindesk.com/markets/2026/12/28/bitcoin-slips-under-usd48-500-as-trump-clears-way-for-china-chip-curbs
+CRUDE|https://oilprice.com/Latest-Energy-News/World-News/Indias-LPG-Imports-Could-Surge-30-by-2030.html
+CRYPTO|https://news.bitcoin.com/featured/bitcoins-biggest-corporate-holders-2026-who-bought-sold-held-on/
