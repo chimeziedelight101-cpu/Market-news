@@ -342,3 +342,5 @@ USDJPY|https://investinglive.com/central-banks/boj-summary-of-opinions-preview-7
 CRYPTO|https://news.bitcoin.com/finance/biggest-crypto-winners-losers-2026-only-7-billion-dollar-coins-made-money/
 CRUDE|https://investinglive.com/news/japan-factory-output-rises-just-0-2-in-november-missing-forecasts-as-retail-sales-lag/
 USDJPY|https://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf
+USDJPY|https://investinglive.com/central-banks/boj-opinions-weak-yen-bolstered-case-for-december-hike-but-one-view-allows-for-rate-cuts/
+USDJPY|http://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf
