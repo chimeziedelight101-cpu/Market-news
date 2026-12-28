@@ -348,3 +348,4 @@ CRYPTO|https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-s
 USDJPY|https://www.investing.com/news/forex-news/yen-briefly-hits-5month-low-after-boj-policy-signals-5104233
 USDJPY|https://www.investing.com/news/forex-news/asia-fx-yen-hits-5month-low-as-boj-flags-inflation-risks-from-currency-weakness-5104237
 CRYPTO|https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+CRYPTO|https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
