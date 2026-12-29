@@ -470,3 +470,4 @@ CRUDE|https://oilprice.com/Geopolitics/International/What-Comes-Next-for-Cuba-Af
 USDJPY|https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm
 CRYPTO|https://cointelegraph.com/news/argentina-rules-out-crypto-payments-citizenship-economic-recession?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
 CRYPTO|https://news.bitcoin.com/featured/solana-2026-alpenglow-wall-street-adoption-brutal-year-sol/
+CRUDE|https://oilprice.com/Alternative-Energy/Renewable-Energy/Renewables-Are-Cutting-Power-Prices-but-Europe-Still-Has-a-Gas-Problem.html
