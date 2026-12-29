@@ -450,3 +450,5 @@ CRUDE|https://investinglive.com/news/kickstarting-the-na-session-yields-move-hig
 CRUDE|https://www.eia.gov/todayinenergy/detail.php?id=68664
 CRYPTO|https://www.coindesk.com/markets/2026/12/29/kazakhstan-starts-adding-locally-mined-bitcoin-to-state-crypto-reserve
 CRYPTO|https://cointelegraph.com/news/metaplanet-invests-fintech-nudge-bitcoin-rewards-card?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+CRUDE|https://oilprice.com/Geopolitics/North-America/Why-Trump-Is-Taking-Aim-at-Cubas-Drone-Arsenal.html
+CRUDE|https://oilprice.com/Latest-Energy-News/World-News/UK-Urged-to-Boost-Battery-Recycling-to-Source-Critical-Minerals.html
