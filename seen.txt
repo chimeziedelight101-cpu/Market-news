@@ -465,3 +465,4 @@ CRYPTO|https://news.bitcoin.com/finance/carlyles-rubenstein-warns-us-will-inflat
 CRUDE|https://oilprice.com/Latest-Energy-News/World-News/Brent-Near-90-Russian-Oil-Below-50-as-Discounts-Hit-Records.html
 USDJPY|https://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2611.pdf
 CRYPTO|https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+CRUDE|https://oilprice.com/Energy/Energy-General/The-Trillion-Dollar-Race-to-Fix-the-Worlds-Power-Grids.html
