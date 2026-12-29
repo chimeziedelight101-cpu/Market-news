@@ -420,3 +420,8 @@ USDJPY|https://www.investing.com/news/forex-news/dollar-stands-strong-as-strikes
 CRYPTO|https://investinglive.com/cryptocurrency/ethereum-s-2027-security-upgrade-safer-signatures-first-faster-transactions-later/
 USDJPY|https://www.investing.com/news/forex-news/asia-fx-yen-nears-intervention-threshold-as-cuba-strikes-bolster-dollar-demand-5105733
 CRYPTO|https://investinglive.com/cryptocurrency/one-eth-whale-may-be-cutting-losses-as-another-swaps-bitcoin-for-more/
+CRUDE|https://investinglive.com/news/investinglive-asia-pacific-market-news-asia-stocks-shrug-off-cuba-strikes/
+USDJPY|https://investinglive.com/orders/fx-option-expiries-for-29-december-10am-new-york-cut/
+CRYPTO|https://www.coindesk.com/markets/2026/12/29/zcash-jumps-5-as-bitcoin-ether-and-sol-climb-with-asian-chip-stocks
+CRYPTO|https://www.coindesk.com/tech/2026/12/29/bitcoin-s-quantum-upgrade-needs-wallet-rules-and-now-it-has-a-draft
+CRYPTO|https://cointelegraph.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
