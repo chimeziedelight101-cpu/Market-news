@@ -462,3 +462,6 @@ CRUDE|https://oilprice.com/Geopolitics/North-America/How-Long-Could-Cuba-Hold-Ou
 CRUDE|https://oilprice.com/Latest-Energy-News/World-News/Dangote-Refinery-Increasingly-Relies-on-Domestic-Nigerian-Crude.html
 CRYPTO|https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
 CRYPTO|https://news.bitcoin.com/finance/carlyles-rubenstein-warns-us-will-inflate-away-41t-debt/
+CRUDE|https://oilprice.com/Latest-Energy-News/World-News/Brent-Near-90-Russian-Oil-Below-50-as-Discounts-Hit-Records.html
+USDJPY|https://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2611.pdf
+CRYPTO|https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
