@@ -466,3 +466,7 @@ CRUDE|https://oilprice.com/Latest-Energy-News/World-News/Brent-Near-90-Russian-O
 USDJPY|https://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2611.pdf
 CRYPTO|https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
 CRUDE|https://oilprice.com/Energy/Energy-General/The-Trillion-Dollar-Race-to-Fix-the-Worlds-Power-Grids.html
+CRUDE|https://oilprice.com/Geopolitics/International/What-Comes-Next-for-Cuba-After-the-US-Strikes-on-Havana.html
+USDJPY|https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm
+CRYPTO|https://cointelegraph.com/news/argentina-rules-out-crypto-payments-citizenship-economic-recession?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+CRYPTO|https://news.bitcoin.com/featured/solana-2026-alpenglow-wall-street-adoption-brutal-year-sol/
