@@ -435,3 +435,6 @@ CRYPTO|https://cointelegraph.com/markets/bitcoin-etf-inflow-streak-449-million-t
 CRUDE|https://oilprice.com/Latest-Energy-News/World-News/Experts-Question-Trumps-Claim-That-Cuba-Threatened-US-Oil-Refineries.html
 USDJPY|https://www.investing.com/news/forex-news/euro-yields-edge-higher-toward-1month-peaks-as-cuba-risks-fades-5105816
 CRYPTO|https://cointelegraph.com/news/lido-january-vote-post-quantum-staking-transition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+CRUDE|https://oilprice.com/Latest-Energy-News/World-News/Tanker-Giants-Rake-In-27-Billion-as-Hormuz-Crisis-Sends-Rates-Soaring.html
+USDJPY|https://www.investing.com/news/forex-news/sterling-today-pound-inches-up-as-fed-outlook-and-global-tensions-cap-gains-5105836
+CRYPTO|https://cointelegraph.com/news/putin-law-require-exchanges-withhold-taxes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
