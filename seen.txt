@@ -413,3 +413,8 @@ CRYPTO|https://news.bitcoin.com/security/google-deepmind-blocks-gemini-from-brea
 USDJPY|http://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2611.pdf
 CRUDE|https://oilprice.com/Energy/Natural-Gas/Is-Greece-Europes-Last-Great-Gas-Exploration-Frontier.html
 CRYPTO|https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+USDJPY|https://investinglive.com/central-banks/pboc-sets-usd-cny-reference-rate-for-today-at-6-7002-vs-estimate-at-6-6821/
+USDJPY|https://investinglive.com/central-banks/goldman-sees-one-more-fed-hike-then-a-november-cut-defying-bond-market-bets-for-2027/
+USDJPY|https://investinglive.com/central-banks/pboc-is-expected-to-set-the-usd-cny-reference-rate-at-6-6821-reuters-estimate/
+USDJPY|https://www.investing.com/news/forex-news/dollar-stands-strong-as-strikes-on-cuba-lift-safehaven-demand-yen-lingers-5105642
+CRYPTO|https://investinglive.com/cryptocurrency/ethereum-s-2027-security-upgrade-safer-signatures-first-faster-transactions-later/
