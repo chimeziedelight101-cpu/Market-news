@@ -458,3 +458,7 @@ CRYPTO|https://cointelegraph.com/magazine/stablecoins-wall-streets-thinking-bloc
 CRYPTO|https://news.bitcoin.com/featured/vc-year-2026-investors-maintained-conviction-crypto-tumbled/
 CRUDE|https://oilprice.com/Energy/Crude-Oil/Hormuz-Tensions-Keep-Brent-Above-90-Into-Year-End.html
 CRYPTO|https://www.coindesk.com/tech/2026/12/29/zcash-unveils-hinoki-upgrade-to-further-protect-private-payments-from-quantum-computers
+CRUDE|https://oilprice.com/Geopolitics/North-America/How-Long-Could-Cuba-Hold-Out-Against-a-US-Invasion.html
+CRUDE|https://oilprice.com/Latest-Energy-News/World-News/Dangote-Refinery-Increasingly-Relies-on-Domestic-Nigerian-Crude.html
+CRYPTO|https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+CRYPTO|https://news.bitcoin.com/finance/carlyles-rubenstein-warns-us-will-inflate-away-41t-debt/
