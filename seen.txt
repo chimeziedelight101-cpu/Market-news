@@ -456,3 +456,5 @@ CRUDE|https://oilprice.com/Latest-Energy-News/World-News/UAEs-Economy-to-Surge-9
 CRUDE|https://investinglive.com/news/case-schiller-home-price-index-0-2-vs-0-1-estimate-yoy-2-4-vs-2-6-last-month/
 CRYPTO|https://cointelegraph.com/magazine/stablecoins-wall-streets-thinking-blockchains-kraken-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
 CRYPTO|https://news.bitcoin.com/featured/vc-year-2026-investors-maintained-conviction-crypto-tumbled/
+CRUDE|https://oilprice.com/Energy/Crude-Oil/Hormuz-Tensions-Keep-Brent-Above-90-Into-Year-End.html
+CRYPTO|https://www.coindesk.com/tech/2026/12/29/zcash-unveils-hinoki-upgrade-to-further-protect-private-payments-from-quantum-computers
