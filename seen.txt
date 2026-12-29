@@ -442,3 +442,4 @@ CRYPTO|https://www.coindesk.com/markets/2026/12/29/usdt-s-share-of-the-crypto-ma
 CRYPTO|https://cointelegraph.com/markets/bitcoin-record-capital-outflows-continue-realized-cap-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
 CRYPTO|https://cointelegraph.com/magazine/cryptos-biggest-market-winners-losers-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
 CRYPTO|https://news.bitcoin.com/featured/from-distant-threat-market-crisis-how-quantum-fears-reshaped-crypto-2026/
+CRYPTO|https://cointelegraph.com/news/kazakhstan-mined-bitcoin-state-crypto-reserve?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
