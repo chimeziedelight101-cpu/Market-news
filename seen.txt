@@ -445,3 +445,8 @@ CRYPTO|https://news.bitcoin.com/featured/from-distant-threat-market-crisis-how-q
 CRYPTO|https://cointelegraph.com/news/kazakhstan-mined-bitcoin-state-crypto-reserve?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
 CRUDE|https://oilprice.com/Latest-Energy-News/World-News/Iraq-Trucks-Crude-to-Syria-as-Hormuz-Attacks-Mount.html
 CRYPTO|https://cointelegraph.com/news/south-koreas-ftc-plan-crypto-exchanges-hire-market-makers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+CRUDE|https://oilprice.com/Latest-Energy-News/World-News/Australia-Braces-for-Power-Cuts-Amid-Extreme-Heat-and-Winds.html
+CRUDE|https://investinglive.com/news/kickstarting-the-na-session-yields-move-higher-as-the-markets-face-a-growing-wall-of-worry/
+CRUDE|https://www.eia.gov/todayinenergy/detail.php?id=68664
+CRYPTO|https://www.coindesk.com/markets/2026/12/29/kazakhstan-starts-adding-locally-mined-bitcoin-to-state-crypto-reserve
+CRYPTO|https://cointelegraph.com/news/metaplanet-invests-fintech-nudge-bitcoin-rewards-card?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
