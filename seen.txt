@@ -495,3 +495,4 @@ CRYPTO|https://news.bitcoin.com/featured/casascius-peeling-spree-intensifies-as-
 USDJPY|https://investinglive.com/central-banks/pboc-sets-usd-cny-reference-rate-for-today-at-6-6998-vs-estimate-at-6-6802/
 USDJPY|http://www.boj.or.jp/en/statistics/set/kess/release/2026/kess2611.pdf
 CRYPTO|https://cointelegraph.com/news/microsoft-ai-ceo-calls-for-outright-ban-on-self-sustaining-ai-agents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+CRYPTO|https://news.bitcoin.com/featured/solana-etfs-2026-1-91-billion-peak-year-end-slump/
