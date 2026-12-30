@@ -513,3 +513,6 @@ CRUDE|https://investinglive.com/news/spain-december-preliminary-cpi-3-5-vs-3-7-y
 CRUDE|https://investinglive.com/news/uk-house-prices-slip-into-annual-decline-as-housing-market-ends-2026-on-a-soft-note/
 CRYPTO|https://cointelegraph.com/news/eu-crypto-user-jan-1-dac8-tax-deadline?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
 CRYPTO|https://cointelegraph.com/news/south-koreas-ftc-blocks-naver-acquisition-upbit-dunamu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+CRUDE|https://investinglive.com/news/spain-inflation-eases-more-than-expected-in-december-but-core-pressures-persist/
+USDJPY|https://www.boj.or.jp/en/statistics/set/kess/release/2026/kess2611.pdf
+CRYPTO|https://news.bitcoin.com/crypto-news/coinbase-exec-finds-20-700-more-btc-tied-to-satoshi-nakamoto/
