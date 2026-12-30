@@ -551,3 +551,6 @@ CRYPTO|https://cointelegraph.com/markets/bitcoin-price-tests-49k-as-markets-brac
 CRUDE|https://oilprice.com/Energy/Energy-General/Recruitment-Giant-Warns-AI-Is-Devouring-British-Jobs.html
 CRYPTO|https://www.coindesk.com/policy/2026/12/30/new-york-says-new-stablecoin-regime-meets-genius-act-standards
 CRYPTO|https://news.bitcoin.com/regulation-and-legal/federal-judge-blocks-cftc-single-stock-perpetuals-approvals/
+CRUDE|https://oilprice.com/Energy/Natural-Gas/Russias-Biggest-Arctic-LNG-Plant-Slows-Before-EU-Ban.html
+CRUDE|https://oilprice.com/Latest-Energy-News/World-News/Brazils-Pre-Salt-Mero-Oilfield-Tops-800000-Barrels-a-Day.html
+CRUDE|https://investinglive.com/news/european-stocks-rise-as-us-stocks-slide/
