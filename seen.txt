@@ -554,3 +554,4 @@ CRYPTO|https://news.bitcoin.com/regulation-and-legal/federal-judge-blocks-cftc-s
 CRUDE|https://oilprice.com/Energy/Natural-Gas/Russias-Biggest-Arctic-LNG-Plant-Slows-Before-EU-Ban.html
 CRUDE|https://oilprice.com/Latest-Energy-News/World-News/Brazils-Pre-Salt-Mero-Oilfield-Tops-800000-Barrels-a-Day.html
 CRUDE|https://investinglive.com/news/european-stocks-rise-as-us-stocks-slide/
+CRYPTO|https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
