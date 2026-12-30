@@ -508,3 +508,8 @@ CRYPTO|https://www.coindesk.com/markets/2026/12/30/here-s-how-bitcoin-and-xrp-be
 CRUDE|https://oilprice.com/Latest-Energy-News/World-News/Indias-Oil-Refiners-Could-Derail-the-Rupees-Recovery.html
 CRUDE|https://investinglive.com/news/uk-december-nationwide-house-prices-0-4-vs-0-2-m-m-expected/
 CRYPTO|https://news.bitcoin.com/altcoins/altcoin-etfs-2026-how-zcash-hyperliquid-emerged-wall-street-winners/
+CRUDE|https://oilprice.com/Latest-Energy-News/World-News/LNG-Tankers-Change-Course-After-Trumps-Strikes-on-Cuba.html
+CRUDE|https://investinglive.com/news/spain-december-preliminary-cpi-3-5-vs-3-7-y-y-expected/
+CRUDE|https://investinglive.com/news/uk-house-prices-slip-into-annual-decline-as-housing-market-ends-2026-on-a-soft-note/
+CRYPTO|https://cointelegraph.com/news/eu-crypto-user-jan-1-dac8-tax-deadline?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+CRYPTO|https://cointelegraph.com/news/south-koreas-ftc-blocks-naver-acquisition-upbit-dunamu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
