@@ -517,3 +517,9 @@ CRUDE|https://investinglive.com/news/spain-inflation-eases-more-than-expected-in
 USDJPY|https://www.boj.or.jp/en/statistics/set/kess/release/2026/kess2611.pdf
 CRYPTO|https://news.bitcoin.com/crypto-news/coinbase-exec-finds-20-700-more-btc-tied-to-satoshi-nakamoto/
 CRUDE|https://oilprice.com/Latest-Energy-News/World-News/Iran-Says-Two-More-Oil-Tankers-Explode-Near-the-Strait-of-Hormuz.html
+CRUDE|https://oilprice.com/Latest-Energy-News/World-News/Houthis-Claim-Attacks-on-Saudi-Energy-Facilities-as-Tanker-Is-Hit.html
+USDJPY|https://www.investing.com/news/forex-news/sterling-today-pound-hits-52week-low-as-dollar-rallies-on-fed-hike-bets-5107186
+USDJPY|https://www.investing.com/news/forex-news/euro-yields-hover-near-1month-highs-capping-inflationscarred-2026-5107181
+CRYPTO|https://www.coindesk.com/markets/2026/12/30/a-top-xrp-ledger-official-faces-an-ethics-push-over-his-links-to-bot-plagued-trading-apps
+CRYPTO|https://cointelegraph.com/markets/bitcoin-buyers-coinbase-binance-focus-50k-breakout-in-play?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+CRYPTO|https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
