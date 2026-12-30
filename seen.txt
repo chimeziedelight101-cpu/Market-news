@@ -516,3 +516,4 @@ CRYPTO|https://cointelegraph.com/news/south-koreas-ftc-blocks-naver-acquisition-
 CRUDE|https://investinglive.com/news/spain-inflation-eases-more-than-expected-in-december-but-core-pressures-persist/
 USDJPY|https://www.boj.or.jp/en/statistics/set/kess/release/2026/kess2611.pdf
 CRYPTO|https://news.bitcoin.com/crypto-news/coinbase-exec-finds-20-700-more-btc-tied-to-satoshi-nakamoto/
+CRUDE|https://oilprice.com/Latest-Energy-News/World-News/Iran-Says-Two-More-Oil-Tankers-Explode-Near-the-Strait-of-Hormuz.html
