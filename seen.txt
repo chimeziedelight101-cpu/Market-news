@@ -496,3 +496,5 @@ USDJPY|https://investinglive.com/central-banks/pboc-sets-usd-cny-reference-rate-
 USDJPY|http://www.boj.or.jp/en/statistics/set/kess/release/2026/kess2611.pdf
 CRYPTO|https://cointelegraph.com/news/microsoft-ai-ceo-calls-for-outright-ban-on-self-sustaining-ai-agents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
 CRYPTO|https://news.bitcoin.com/featured/solana-etfs-2026-1-91-billion-peak-year-end-slump/
+CRUDE|https://investinglive.com/news/investinglive-asia-pacific-market-news-chip-shares-sink-seoul/
+CRYPTO|https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
