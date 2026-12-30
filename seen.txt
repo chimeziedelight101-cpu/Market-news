@@ -540,3 +540,6 @@ CRYPTO|https://www.coindesk.com/tech/2026/12/30/bittensor-founder-pledges-to-rep
 CRYPTO|https://cointelegraph.com/news/zcash-co-founder-quantum-proof-private-transactions-weeks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
 CRUDE|https://oilprice.com/Energy/Energy-General/Russia-Pounds-Ukraines-Power-Grid-Hours-Before-New-Year-Cease-Fire.html
 CRYPTO|https://news.bitcoin.com/featured/blackrocks-2026-crypto-review-etf-losses-tokenization-growth/
+CRUDE|https://oilprice.com/Energy/Crude-Oil/US-Petroleum-Inventories-See-Major-Growth-As-Year-Ends.html
+CRUDE|https://oilprice.com/Latest-Energy-News/World-News/Nigeria-Boosts-Oil-Production-as-It-Targets-2-Million-Bpd-Next-Year.html
+CRUDE|https://investinglive.com/news/kremlin-new-round-of-ukraine-talks-in-abu-dhabi-as-early-as-january/
