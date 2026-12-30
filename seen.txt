@@ -555,3 +555,8 @@ CRUDE|https://oilprice.com/Energy/Natural-Gas/Russias-Biggest-Arctic-LNG-Plant-S
 CRUDE|https://oilprice.com/Latest-Energy-News/World-News/Brazils-Pre-Salt-Mero-Oilfield-Tops-800000-Barrels-a-Day.html
 CRUDE|https://investinglive.com/news/european-stocks-rise-as-us-stocks-slide/
 CRYPTO|https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+CRUDE|https://oilprice.com/Geopolitics/Asia/China-Challenges-US-AI-Dominance-With-New-Global-Organization.html
+USDJPY|https://investinglive.com/central-banks/fomc-meeting-minutes-ahead-stocks-under-pressure-and-near-the-lows-for-the-day/
+USDJPY|https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm
+CRYPTO|https://cointelegraph.com/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+CRYPTO|https://news.bitcoin.com/featured/ethereum-2026-brutal-market-quantum-reckoning-return-mainnet/
