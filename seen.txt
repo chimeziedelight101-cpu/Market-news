@@ -492,3 +492,6 @@ CRYPTO|https://news.bitcoin.com/featured/inside-xrp-etfs-2026-585m-inflows-recor
 CRUDE|https://oilprice.com/Geopolitics/Middle-East/Can-Saudi-Arabia-Secure-a-Houthi-Truce-in-2027.html
 USDJPY|https://investinglive.com/central-banks/pboc-is-expected-to-set-the-usd-cny-reference-rate-at-6-6802-reuters-estimate/
 CRYPTO|https://news.bitcoin.com/featured/casascius-peeling-spree-intensifies-as-one-holder-redeems-1-012-btc/
+USDJPY|https://investinglive.com/central-banks/pboc-sets-usd-cny-reference-rate-for-today-at-6-6998-vs-estimate-at-6-6802/
+USDJPY|http://www.boj.or.jp/en/statistics/set/kess/release/2026/kess2611.pdf
+CRYPTO|https://cointelegraph.com/news/microsoft-ai-ceo-calls-for-outright-ban-on-self-sustaining-ai-agents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
