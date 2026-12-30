@@ -560,3 +560,8 @@ USDJPY|https://investinglive.com/central-banks/fomc-meeting-minutes-ahead-stocks
 USDJPY|https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm
 CRYPTO|https://cointelegraph.com/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
 CRYPTO|https://news.bitcoin.com/featured/ethereum-2026-brutal-market-quantum-reckoning-return-mainnet/
+CRUDE|https://oilprice.com/Energy/Energy-General/Chinas-Diesel-Exports-Set-for-40-Jump-in-January.html
+CRUDE|https://investinglive.com/news/google-s-gemini-ai-code-was-stolen-wall-street-still-doesn-t-know-how-bad-it-is/
+USDJPY|https://investinglive.com/central-banks/fed-minutes-almost-all-participants-see-further-rate-hikes-as-appropriate/
+CRYPTO|https://cointelegraph.com/news/zcash-nears-1k-back-to-back-annual-gains-despite-crypto-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+CRYPTO|https://cointelegraph.com/news/new-york-overhauls-stablecoin-rules-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
