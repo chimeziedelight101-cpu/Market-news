@@ -572,3 +572,5 @@ USDJPY|https://www.investing.com/news/forex-news/loonie-weakens-slightly-amid-cl
 CRYPTO|https://www.coindesk.com/markets/2026/12/30/rough-consensus-in-sight-as-bitcoin-developers-update-initial-waystone-quantum-upgrade-proposal
 CRYPTO|https://cointelegraph.com/news/fed-officials-float-larger-rate-hikes-asinflation-progress-stalls?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
 CRYPTO|https://cointelegraph.com/news/trump-signs-law-banning-war-death-bets-on-us-prediction-markets-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+USDJPY|https://investinglive.com/central-banks/12-of-16-fed-hiking-cycles-led-to-recession-three-clues-to-whether-2027-will-too/
+CRYPTO|https://news.bitcoin.com/exchanges/coinbase-2026-highlights-stock-trading-700-job-cuts-719m-profit-rebound/
