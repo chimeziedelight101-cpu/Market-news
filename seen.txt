@@ -502,3 +502,6 @@ USDJPY|https://www.investing.com/news/forex-news/asian-fx-yen-nears-intervention
 USDJPY|https://investinglive.com/orders/fx-option-expiries-for-30-december-10am-new-york-cut/
 CRYPTO|https://www.coindesk.com/markets/2026/12/30/21shares-shuts-dogecoin-ether-and-sol-etfs-as-it-cuts-most-of-its-u-s-lineup
 CRYPTO|https://www.coindesk.com/markets/2026/12/30/bitcoin-slips-under-usd48-000-with-gold-as-cuba-fears-lift-yields-zec-jumps-7
+CRUDE|https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slip-as-Massive-US-Crude-Build-Overshadows-Houthi-Attacks.html
+CRYPTO|https://www.coindesk.com/policy/2026/12/30/india-names-coinswitch-in-usd5-billion-crypto-foreign-exchange-investigation
+CRYPTO|https://www.coindesk.com/markets/2026/12/30/here-s-how-bitcoin-and-xrp-bear-markets-have-become-progressively-worse
