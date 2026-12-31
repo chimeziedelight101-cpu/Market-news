@@ -622,3 +622,6 @@ CRYPTO|https://news.bitcoin.com/featured/bitmine-2026-6-1m-eth-6-31b-loss-stakin
 CRUDE|https://investinglive.com/news/us-yields-surge-in-2026-as-the-fed-markets-gets-it-wrong/
 CRYPTO|https://news.bitcoin.com/regulation-and-legal/sen-blumenthal-probes-polymarket-over-cuba-strike-bets/
 CRUDE|https://oilprice.com/Energy/Energy-General/Trumps-Proposed-50-Tariffs-Threaten-North-Americas-Auto-Industry.html
+CRUDE|https://investinglive.com/news/it-s-a-wrap-2026-the-year-inflation-returned-yields-surged-and-the-ai-trade-lost-its-momentum/
+USDJPY|https://www.investing.com/news/forex-news/loonie-ends-2026-on-a-sour-note-drops-about-5-for-the-year-5109495
+CRYPTO|https://news.bitcoin.com/featured/ripples-big-year-bank-charter-robinhood-deal-3b-stablecoin/
