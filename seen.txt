@@ -593,3 +593,6 @@ CRYPTO|https://www.coindesk.com/markets/2026/12/31/bitcoin-jumps-above-usd51-000
 CRUDE|https://investinglive.com/news/heads-up-german-markets-are-closed-today-for-new-year-s-eve/
 USDJPY|https://www.investing.com/news/forex-news/reaction-to-us-imposing-import-tariffs-on-refined-copper-5108465
 CRYPTO|https://news.bitcoin.com/altcoins/meme-coins-2026-millions-new-tokens-billions-losses-no-breakout-stars/
+CRUDE|https://oilprice.com/Energy/Crude-Oil/US-Rig-Count-Holds-at-614-in-Final-Baker-Hughes-Report-of-2026.html
+CRUDE|https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Jump-45-as-Trump-Weighs-New-Iran-Strikes.html
+CRYPTO|https://www.coindesk.com/markets/2026/12/31/u-s-agencies-led-by-nsa-call-for-urgent-post-quantum-upgrade-as-older-encryption-faces-faster-phase-out
