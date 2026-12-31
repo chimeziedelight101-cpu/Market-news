@@ -619,3 +619,4 @@ CRYPTO|https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last
 CRYPTO|https://www.coindesk.com/markets/2026/12/31/nye-day-massacre-bond-market-melts-down-hitting-bitcoin-as-trump-approves-copper-tariffs-mulls-iran-strikes
 CRYPTO|https://www.coindesk.com/coindesk-indices/2026/12/31/crypto-for-advisors-crypto-is-about-to-get-boring-and-that-s-a-good-thing
 CRYPTO|https://news.bitcoin.com/featured/bitmine-2026-6-1m-eth-6-31b-loss-staking-pivot/
+CRUDE|https://investinglive.com/news/us-yields-surge-in-2026-as-the-fed-markets-gets-it-wrong/
