@@ -576,3 +576,6 @@ USDJPY|https://investinglive.com/central-banks/12-of-16-fed-hiking-cycles-led-to
 CRYPTO|https://news.bitcoin.com/exchanges/coinbase-2026-highlights-stock-trading-700-job-cuts-719m-profit-rebound/
 CRYPTO|https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
 CRUDE|https://oilprice.com/Energy/Crude-Oil/How-Exxon-and-Chevron-Could-Rewrite-Iraqs-Oil-Future.html
+USDJPY|https://investinglive.com/central-banks/pboc-is-expected-to-set-the-usd-cny-reference-rate-at-6-6659-reuters-estimate/
+USDJPY|https://investinglive.com/central-banks/us-companies-plan-4-price-rises-in-2027-why-the-fed-fears-it-s-becoming-a-habit/
+CRYPTO|https://investinglive.com/cryptocurrency/bitcoin-tests-50-000-as-developers-drop-a-divisive-rule-from-their-quantum-plan/
