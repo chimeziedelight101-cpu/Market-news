@@ -590,3 +590,6 @@ CRYPTO|https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-
 CRYPTO|https://news.bitcoin.com/security/nsa-and-cisa-urge-to-shift-from-vulnerable-elliptic-curves/
 USDJPY|https://investinglive.com/orders/fx-option-expiries-for-31-december-10am-new-york-cut/
 CRYPTO|https://www.coindesk.com/markets/2026/12/31/bitcoin-jumps-above-usd51-000-and-zec-and-dash-steal-the-show
+CRUDE|https://investinglive.com/news/heads-up-german-markets-are-closed-today-for-new-year-s-eve/
+USDJPY|https://www.investing.com/news/forex-news/reaction-to-us-imposing-import-tariffs-on-refined-copper-5108465
+CRYPTO|https://news.bitcoin.com/altcoins/meme-coins-2026-millions-new-tokens-billions-losses-no-breakout-stars/
