@@ -621,3 +621,4 @@ CRYPTO|https://www.coindesk.com/coindesk-indices/2026/12/31/crypto-for-advisors-
 CRYPTO|https://news.bitcoin.com/featured/bitmine-2026-6-1m-eth-6-31b-loss-staking-pivot/
 CRUDE|https://investinglive.com/news/us-yields-surge-in-2026-as-the-fed-markets-gets-it-wrong/
 CRYPTO|https://news.bitcoin.com/regulation-and-legal/sen-blumenthal-probes-polymarket-over-cuba-strike-bets/
+CRUDE|https://oilprice.com/Energy/Energy-General/Trumps-Proposed-50-Tariffs-Threaten-North-Americas-Auto-Industry.html
