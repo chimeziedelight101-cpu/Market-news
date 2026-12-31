@@ -579,3 +579,6 @@ CRUDE|https://oilprice.com/Energy/Crude-Oil/How-Exxon-and-Chevron-Could-Rewrite-
 USDJPY|https://investinglive.com/central-banks/pboc-is-expected-to-set-the-usd-cny-reference-rate-at-6-6659-reuters-estimate/
 USDJPY|https://investinglive.com/central-banks/us-companies-plan-4-price-rises-in-2027-why-the-fed-fears-it-s-becoming-a-habit/
 CRYPTO|https://investinglive.com/cryptocurrency/bitcoin-tests-50-000-as-developers-drop-a-divisive-rule-from-their-quantum-plan/
+CRUDE|https://investinglive.com/news/china-s-factories-shrink-for-a-third-month-but-high-tech-makers-are-still-growing/
+CRUDE|https://investinglive.com/news/china-pmi-manufacturing-49-5-expected-49-5-services-50-0-prior-49-7/
+USDJPY|https://investinglive.com/central-banks/pboc-sets-usd-cny-reference-rate-for-today-at-6-6988-vs-estimate-at-6-6659/
