@@ -597,3 +597,6 @@ CRUDE|https://oilprice.com/Energy/Crude-Oil/US-Rig-Count-Holds-at-614-in-Final-B
 CRUDE|https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Jump-45-as-Trump-Weighs-New-Iran-Strikes.html
 CRYPTO|https://www.coindesk.com/markets/2026/12/31/u-s-agencies-led-by-nsa-call-for-urgent-post-quantum-upgrade-as-older-encryption-faces-faster-phase-out
 CRYPTO|https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+CRUDE|https://oilprice.com/Geopolitics/Europe/Europes-New-Russia-Sanctions-Reveal-a-Deeper-Security-Fear.html
+USDJPY|https://www.investing.com/news/forex-news/sterling-today-pound-heads-for-worst-year-since-2022-as-dollar-dominates-5108543
+CRYPTO|https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
