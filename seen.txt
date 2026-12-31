@@ -605,3 +605,5 @@ CRYPTO|https://news.bitcoin.com/regulation-and-legal/10-biggest-us-crypto-regula
 USDJPY|https://www.investing.com/news/forex-news/breaking-down-the-dollars-future-as-the-worlds-leading-currency-5108670
 CRYPTO|https://cointelegraph.com/news/bittensor-exploit-points-serial-hacker-19-incidents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
 CRYPTO|https://cointelegraph.com/news/latvia-crypto-license-hub-poland-mica-deadlock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+CRUDE|https://investinglive.com/news/investinglive-european-session-wrap-oil-surges-as-middle-east-tensions-flare-up-again/
+CRYPTO|https://news.bitcoin.com/featured/saylors-2140-bitcoin-prediction-satoshis-stash-intact-last-coin-mined-network-stronger/
