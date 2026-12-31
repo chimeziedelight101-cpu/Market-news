@@ -588,3 +588,5 @@ USDJPY|https://www.investing.com/news/forex-news/trump-signs-proclamation-imposi
 USDJPY|https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-eyes-best-year-since-2015-yen-nears-intervention-5108458
 CRYPTO|https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
 CRYPTO|https://news.bitcoin.com/security/nsa-and-cisa-urge-to-shift-from-vulnerable-elliptic-curves/
+USDJPY|https://investinglive.com/orders/fx-option-expiries-for-31-december-10am-new-york-cut/
+CRYPTO|https://www.coindesk.com/markets/2026/12/31/bitcoin-jumps-above-usd51-000-and-zec-and-dash-steal-the-show
