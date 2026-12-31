@@ -610,3 +610,5 @@ CRYPTO|https://news.bitcoin.com/featured/saylors-2140-bitcoin-prediction-satoshi
 CRUDE|https://investinglive.com/news/us-initial-jobless-claims-188k-vs-190k-estimate/
 USDJPY|https://www.investing.com/news/forex-news/us-10year-yield-heads-for-1st-yearend-above-5-since-2001-on-fed-pivots-5108771
 CRYPTO|https://news.bitcoin.com/security/biggest-crypto-heists-2026-binance-record-6-3b-loss/
+CRUDE|https://oilprice.com/Energy/Energy-General/Central-Asia-Courts-Global-Investors-as-Its-Energy-Crisis-Deepens.html
+CRYPTO|https://www.coindesk.com/tokenization/2026/12/30/crypto-s-center-of-gravity-moves-to-new-york
