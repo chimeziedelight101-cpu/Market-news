@@ -582,3 +582,4 @@ CRYPTO|https://investinglive.com/cryptocurrency/bitcoin-tests-50-000-as-develope
 CRUDE|https://investinglive.com/news/china-s-factories-shrink-for-a-third-month-but-high-tech-makers-are-still-growing/
 CRUDE|https://investinglive.com/news/china-pmi-manufacturing-49-5-expected-49-5-services-50-0-prior-49-7/
 USDJPY|https://investinglive.com/central-banks/pboc-sets-usd-cny-reference-rate-for-today-at-6-6988-vs-estimate-at-6-6659/
+CRYPTO|https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
