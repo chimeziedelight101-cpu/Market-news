@@ -575,3 +575,4 @@ CRYPTO|https://cointelegraph.com/news/trump-signs-law-banning-war-death-bets-on-
 USDJPY|https://investinglive.com/central-banks/12-of-16-fed-hiking-cycles-led-to-recession-three-clues-to-whether-2027-will-too/
 CRYPTO|https://news.bitcoin.com/exchanges/coinbase-2026-highlights-stock-trading-700-job-cuts-719m-profit-rebound/
 CRYPTO|https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+CRUDE|https://oilprice.com/Energy/Crude-Oil/How-Exxon-and-Chevron-Could-Rewrite-Iraqs-Oil-Future.html
