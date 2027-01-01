@@ -627,3 +627,4 @@ USDJPY|https://www.investing.com/news/forex-news/loonie-ends-2026-on-a-sour-note
 CRYPTO|https://news.bitcoin.com/featured/ripples-big-year-bank-charter-robinhood-deal-3b-stablecoin/
 CRUDE|https://oilprice.com/Energy/Crude-Oil/Libyas-Oil-Revival-Faces-a-Crisis-of-Confidence.html
 CRYPTO|https://news.bitcoin.com/featured/stablecoins-face-biggest-real-world-test-2027-industry-leaders-say/
+CRYPTO|https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
