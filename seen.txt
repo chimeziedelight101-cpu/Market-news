@@ -637,3 +637,4 @@ CRYPTO|https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-
 CRYPTO|https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
 CRUDE|https://oilprice.com/Alternative-Energy/Renewable-Energy/Mexico-Bets-Billions-on-Renewables-After-Years-of-Oil-and-Gas-Dominance.html
 CRYPTO|https://news.bitcoin.com/featured/robert-kiyosaki-told-followers-buy-dip-dumped-his-crypto-2026/
+CRUDE|https://oilprice.com/Energy/Energy-General/Democrats-Prepare-to-Challenge-Trumps-Grip-on-US-Foreign-Policy.html
