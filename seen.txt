@@ -638,3 +638,6 @@ CRYPTO|https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went
 CRUDE|https://oilprice.com/Alternative-Energy/Renewable-Energy/Mexico-Bets-Billions-on-Renewables-After-Years-of-Oil-and-Gas-Dominance.html
 CRYPTO|https://news.bitcoin.com/featured/robert-kiyosaki-told-followers-buy-dip-dumped-his-crypto-2026/
 CRUDE|https://oilprice.com/Energy/Energy-General/Democrats-Prepare-to-Challenge-Trumps-Grip-on-US-Foreign-Policy.html
+CRUDE|https://oilprice.com/Energy/Energy-General/Cubas-Critical-Minerals-Come-Under-Scrutiny-After-US-Strike.html
+CRUDE|https://investinglive.com/news/trump-expected-to-authorize-more-strikes-on-iran-report/
+CRYPTO|https://news.bitcoin.com/regulation-and-legal/clarity-act-failure-2026-what-means-whats-next/
