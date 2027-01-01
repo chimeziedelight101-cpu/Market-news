@@ -630,3 +630,4 @@ CRYPTO|https://news.bitcoin.com/featured/stablecoins-face-biggest-real-world-tes
 CRYPTO|https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
 CRYPTO|https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
 CRYPTO|https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+CRYPTO|https://news.bitcoin.com/featured/casualties-2026-crypto-winter-hundreds-projects-go-dark/
