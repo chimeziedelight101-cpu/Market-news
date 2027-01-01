@@ -634,3 +634,4 @@ CRYPTO|https://news.bitcoin.com/featured/casualties-2026-crypto-winter-hundreds-
 CRYPTO|https://www.coindesk.com/policy/2027/01/01/if-senate-banking-committee-returns-to-crypto-gatekeeping-here-s-who-the-industry-faces
 CRYPTO|https://www.coindesk.com/opinion/2027/01/01/10-outrageous-forecasts-for-2027
 CRYPTO|https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+CRYPTO|https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
