@@ -644,3 +644,4 @@ CRYPTO|https://news.bitcoin.com/regulation-and-legal/clarity-act-failure-2026-wh
 CRUDE|https://investinglive.com/news/us-and-israel-launch-fresh-strikes-on-iran-reportedly-target-supreme-leader-khamenei/
 CRYPTO|https://news.bitcoin.com/featured/ripple-accelerates-xrp-quantum-defense-as-us-deadline-moves-up-8-years/
 CRYPTO|https://www.coindesk.com/markets/2027/01/01/bitcoin-sinks-to-usd47-000-as-u-s-unleashes-fresh-attacks-on-iran
+CRYPTO|https://news.bitcoin.com/crypto-news/bitcoin-sinks-to-46-5k-as-us-and-israel-strike-iran/
