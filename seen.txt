@@ -651,3 +651,4 @@ CRUDE|https://oilprice.com/Latest-Energy-News/World-News/US-and-Israel-Reignite-
 CRYPTO|https://cointelegraph.com/news/december-crypto-hack-losses-fall-25-to-206m-peckshield-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
 CRUDE|https://oilprice.com/Latest-Energy-News/World-News/Deadly-Airstrikes-Sweep-Iraq-as-US-Embassy-Comes-Under-Attack.html
 CRYPTO|https://news.bitcoin.com/featured/what-expect-us-crypto-regulation-2027-democrats-congress/
+CRYPTO|https://cointelegraph.com/news/washington-judge-holds-kalshi-in-contempt-levies-fines-for-breaching-betting-injunction?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
