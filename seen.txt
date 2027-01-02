@@ -641,3 +641,5 @@ CRUDE|https://oilprice.com/Energy/Energy-General/Democrats-Prepare-to-Challenge-
 CRUDE|https://oilprice.com/Energy/Energy-General/Cubas-Critical-Minerals-Come-Under-Scrutiny-After-US-Strike.html
 CRUDE|https://investinglive.com/news/trump-expected-to-authorize-more-strikes-on-iran-report/
 CRYPTO|https://news.bitcoin.com/regulation-and-legal/clarity-act-failure-2026-what-means-whats-next/
+CRUDE|https://investinglive.com/news/us-and-israel-launch-fresh-strikes-on-iran-reportedly-target-supreme-leader-khamenei/
+CRYPTO|https://news.bitcoin.com/featured/ripple-accelerates-xrp-quantum-defense-as-us-deadline-moves-up-8-years/
